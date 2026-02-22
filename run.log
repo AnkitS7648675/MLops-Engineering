@@ -1,0 +1,13 @@
+2024-01-06 16:00:00 - INFO - Job started
+2024-01-06 16:00:00 - INFO - Config loaded: seed=42, window=5, version=v1
+2024-01-06 16:00:00 - INFO - Data loaded: 10000 rows
+2024-01-06 16:00:01 - INFO - Rolling mean calculated with window=5
+2024-01-06 16:00:01 - INFO - Signals generated
+2024-01-06 16:00:01 - INFO - Metrics: signal_rate=0.4990, rows_processed=10000
+2024-01-06 16:00:01 - INFO - Job completed successfully in 127ms2026-02-22 14:13:47,069 - INFO - Job started
+2026-02-22 14:13:47,071 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-22 14:13:47,114 - INFO - Data loaded: 10000 rows
+2026-02-22 14:13:47,122 - INFO - Rolling mean calculated with window=5
+2026-02-22 14:13:47,124 - INFO - Signals generated
+2026-02-22 14:13:47,135 - INFO - Metrics: signal_rate=0.4989, rows_processed=10000
+2026-02-22 14:13:47,135 - INFO - Job completed successfully in 61ms
